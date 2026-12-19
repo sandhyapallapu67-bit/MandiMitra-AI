@@ -1,0 +1,29 @@
+crop,market,selling_price,transport_cost,handling_cost,storage_cost,spoilage_percent
+Tomato,Local Rythu Bazaar,24,120,60,40,4.0
+Tomato,District Wholesale Mandi,27,320,95,85,7.5
+Tomato,Metro Terminal Market,30,620,140,160,13.0
+Tomato,Regional Cold-Chain Hub,28,280,105,130,2.5
+Rice,Village Grain Yard,40,90,50,30,0.8
+Rice,Taluka APMC Mandi,43,170,70,45,1.0
+Rice,City Rice Exchange,45,340,120,90,1.5
+Rice,Export Collection Point,46,490,160,130,2.0
+Onion,Local Farmers Market,21,100,55,35,2.5
+Onion,District Onion Yard,25,240,85,70,3.5
+Onion,State Mega Mandi,28,520,130,120,6.5
+Onion,Cooperative Grading Center,26,290,90,95,2.0
+Potato,Town Vegetable Yard,18,95,50,30,3.0
+Potato,District Produce Mandi,21,200,75,65,3.5
+Potato,Cold Storage Auction Hub,22,310,90,120,1.5
+Potato,Metro Wholesale Hub,24,530,125,130,5.5
+Wheat,Local Procurement Center,26,80,45,25,0.6
+Wheat,District Grain Mandi,29,180,65,40,0.8
+Wheat,Regional Flour Mill Yard,30,300,95,70,1.0
+Wheat,Metro Commodity Exchange,32,510,135,110,1.5
+Chilli,Local Spice Yard,145,140,90,60,2.5
+Chilli,Regional Dry-Chilli Mandi,158,280,130,110,2.0
+Chilli,Interstate Spice Terminal,165,590,185,175,5.0
+Chilli,Quality Grading Spice Hub,162,350,150,140,1.2
+Cotton,Local Ginning Yard,68,110,65,40,0.8
+Cotton,Taluka Cotton Market,72,190,85,55,1.0
+Cotton,Regional Textile Hub,75,420,145,105,1.8
+Cotton,Metro Spinning Mill Depot,77,620,190,140,2.5
